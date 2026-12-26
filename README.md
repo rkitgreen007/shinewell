@@ -1,0 +1,1 @@
+Shinewell - Shopify Nextjs based booking marketplace: real-time calendar availability, staff assignment, service duration logic, localized checkout flows, clean REST/GraphQL APIs, automated reminders, and maintainable, GDPR-conscious architecture.
